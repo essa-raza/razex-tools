@@ -1,0 +1,17 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.cache/
+.claude/
+.codex/
+.codex-logs/
+Key/
+*.pem
+
+node_modules/
+dist/
+build/
+.DS_Store

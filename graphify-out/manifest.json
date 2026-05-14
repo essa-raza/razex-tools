@@ -1,0 +1,414 @@
+{
+  "D:\\development\\Razex-TOOLS\\check.ps1": {
+    "mtime": 1778261682.5394552,
+    "hash": "f3d72dce8948765e574f7d04dd334eab"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\backend\\app\\main.py": {
+    "mtime": 1778261682.5169857,
+    "hash": "10ccde563b1df2c76697c27e2a641f4a"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\backend\\app\\routes.py": {
+    "mtime": 1778261682.5169857,
+    "hash": "de1383159f723fa5204bc9eef8673bbf"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\backend\\app\\__init__.py": {
+    "mtime": 1778261682.5169857,
+    "hash": "81051bcc2cf1bedf378224b0a93e2877"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.5259712,
+    "hash": "fa91453358b56681481f75f81d1bfccd"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\vite.config.js": {
+    "mtime": 1778261682.532714,
+    "hash": "4229fac2b65f419d327533746bb1b1fe"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\src\\App.jsx": {
+    "mtime": 1778261682.532714,
+    "hash": "80cbf73925ea187e64da47e35fec32d2"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.532714,
+    "hash": "76c24c9182c040e6b1d95c0347d09666"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\backend\\app\\main.py": {
+    "mtime": 1778261682.6515865,
+    "hash": "90f29bbd49775d711dd22806795ab34c"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\backend\\app\\routes.py": {
+    "mtime": 1778261682.6515865,
+    "hash": "da77afc09c912ebfc086f7b40aeeffad"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.6515865,
+    "hash": "ec81c245219821c53e54825db782cf5f"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\frontend\\vite.config.js": {
+    "mtime": 1778261682.6597679,
+    "hash": "4229fac2b65f419d327533746bb1b1fe"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\frontend\\src\\App.jsx": {
+    "mtime": 1778261682.657991,
+    "hash": "0c4b7dd95368e7ab0de29ef085a979aa"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.6597679,
+    "hash": "e21ddc2eb685cd4b1f3d5f014af9b37f"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\backend\\app\\main.py": {
+    "mtime": 1778261682.6597679,
+    "hash": "871d8d7d4c0a8905a53118baec539950"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\backend\\app\\routes.py": {
+    "mtime": 1778261682.6597679,
+    "hash": "2522ebcc976ee890e68a98e66c7ddd9c"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.6597679,
+    "hash": "ec81c245219821c53e54825db782cf5f"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\frontend\\vite.config.js": {
+    "mtime": 1778261682.6693168,
+    "hash": "4229fac2b65f419d327533746bb1b1fe"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\frontend\\src\\App.jsx": {
+    "mtime": 1778261682.6693168,
+    "hash": "93cca30c32f38d9f9b49db3ddaf9b3c3"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.6693168,
+    "hash": "e21ddc2eb685cd4b1f3d5f014af9b37f"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\backend\\app\\main.py": {
+    "mtime": 1778261682.6738029,
+    "hash": "4f60218c2b7c1b1fa8e367f6ee139251"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\backend\\app\\routes.py": {
+    "mtime": 1778261682.6738029,
+    "hash": "9c2890264a57c1f41795ce9a247bc463"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.6773715,
+    "hash": "fa91453358b56681481f75f81d1bfccd"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\vite.config.js": {
+    "mtime": 1778261682.6870265,
+    "hash": "705d0e74b85c5e45ac5e71dd6c7a2959"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\src\\App.jsx": {
+    "mtime": 1778261682.6823475,
+    "hash": "0a276f75411d1cc0352ee35ab7d305db"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.6870265,
+    "hash": "176f688e92df384899bf1236f2e5b8dc"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\backend\\app\\main.py": {
+    "mtime": 1778261682.688168,
+    "hash": "3ef3a77a34cab694db72a464a16935a4"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\backend\\app\\routes.py": {
+    "mtime": 1778261682.688168,
+    "hash": "b17dcb12a0e3641be177b0ee46136cb7"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.688168,
+    "hash": "ec81c245219821c53e54825db782cf5f"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\frontend\\vite.config.js": {
+    "mtime": 1778261682.696566,
+    "hash": "4229fac2b65f419d327533746bb1b1fe"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\frontend\\src\\App.jsx": {
+    "mtime": 1778261682.6930332,
+    "hash": "404c875b7aa227c5b280904ba8bcb60b"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.6930332,
+    "hash": "e21ddc2eb685cd4b1f3d5f014af9b37f"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\backend\\app\\main.py": {
+    "mtime": 1778261682.699133,
+    "hash": "2a8d3ba381f7e35fed22ad883d054f34"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\backend\\app\\routes.py": {
+    "mtime": 1778261682.699133,
+    "hash": "50d225727e846b83cde60a5b372a7b57"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.7002785,
+    "hash": "ec81c245219821c53e54825db782cf5f"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\frontend\\vite.config.js": {
+    "mtime": 1778261682.7082918,
+    "hash": "4229fac2b65f419d327533746bb1b1fe"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\frontend\\src\\App.jsx": {
+    "mtime": 1778261682.7053888,
+    "hash": "d06cd36752b76f9a86a08fcdc27162b4"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.7069933,
+    "hash": "e21ddc2eb685cd4b1f3d5f014af9b37f"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\backend\\app\\main.py": {
+    "mtime": 1778261682.7096362,
+    "hash": "cddab055e3687c6095a8763c395cb82c"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\backend\\app\\routes.py": {
+    "mtime": 1778261682.710795,
+    "hash": "cb3c6fad6f858b409d8035a172740266"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.710795,
+    "hash": "ec81c245219821c53e54825db782cf5f"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\frontend\\vite.config.js": {
+    "mtime": 1778261682.7177036,
+    "hash": "4229fac2b65f419d327533746bb1b1fe"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\frontend\\src\\App.jsx": {
+    "mtime": 1778261682.7143025,
+    "hash": "f6cf4c735b26dff9836fe89d18dfbda1"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.7143025,
+    "hash": "e21ddc2eb685cd4b1f3d5f014af9b37f"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\env_utils.py": {
+    "mtime": 1778328165.04294,
+    "hash": "0aa5b5c1cc725a6a2f66e0f01922dc43"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\mailer.py": {
+    "mtime": 1778328351.1754346,
+    "hash": "f64967f6c83cbf2637422fe7060ae9c4"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\main.py": {
+    "mtime": 1778330813.0613022,
+    "hash": "4108890f48b6b50f1fbf128d86685f47"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\background_remover.py": {
+    "mtime": 1778261682.7196,
+    "hash": "de1383159f723fa5204bc9eef8673bbf"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\image_converter.py": {
+    "mtime": 1778261682.7217135,
+    "hash": "da77afc09c912ebfc086f7b40aeeffad"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\jpg_to_pdf.py": {
+    "mtime": 1778261682.7217135,
+    "hash": "2522ebcc976ee890e68a98e66c7ddd9c"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\leads.py": {
+    "mtime": 1778327191.7872694,
+    "hash": "9eb5c3ec921fd833a72dabfaa096e650"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\pdf_compressor.py": {
+    "mtime": 1778261682.7232463,
+    "hash": "9c2890264a57c1f41795ce9a247bc463"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\pdf_merge_split.py": {
+    "mtime": 1778261682.7232463,
+    "hash": "b17dcb12a0e3641be177b0ee46136cb7"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\pdf_to_jpg.py": {
+    "mtime": 1778261682.7244525,
+    "hash": "50d225727e846b83cde60a5b372a7b57"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\pdf_to_word.py": {
+    "mtime": 1778261682.7244525,
+    "hash": "cb3c6fad6f858b409d8035a172740266"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\backend\\app\\tool_routes\\__init__.py": {
+    "mtime": 1778261682.7196,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\eslint.config.js": {
+    "mtime": 1778261682.7261972,
+    "hash": "ec81c245219821c53e54825db782cf5f"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\vite.config.js": {
+    "mtime": 1778261682.7460232,
+    "hash": "b9e4c8b5e110cb5e577f917a7f79bccd"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\App.jsx": {
+    "mtime": 1778330311.0066535,
+    "hash": "f2da4a6b45e702a74b74e15214954ab6"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\main.jsx": {
+    "mtime": 1778261682.7261972,
+    "hash": "e21ddc2eb685cd4b1f3d5f014af9b37f"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\components\\HomePage.jsx": {
+    "mtime": 1778330381.9531374,
+    "hash": "87d74f7a7ef7c57e21bf44829b897879"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\components\\Navbar.jsx": {
+    "mtime": 1778325346.5587685,
+    "hash": "c238a571a1a7d69276fb90eb50d1631c"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\lib\\api.js": {
+    "mtime": 1778330276.9593155,
+    "hash": "2e1501c1bf011c8a8053109cba6ba9d4"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\useFileDrop.js": {
+    "mtime": 1778265452.3130355,
+    "hash": "b48908737275fd925b37729c3b15f7c3"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\background-remover\\App.jsx": {
+    "mtime": 1778330776.06996,
+    "hash": "368f9fc93f5c8fa69afa470a5ccf4e71"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\image-converter\\App.jsx": {
+    "mtime": 1778330584.5259266,
+    "hash": "de6705d7133625e3f78263079ebd80e7"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\jpg-to-pdf\\App.jsx": {
+    "mtime": 1778330620.841249,
+    "hash": "0fe02e633f9550b19dfd1c3d719cac7f"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\pdf-compressor\\App.jsx": {
+    "mtime": 1778330655.8776038,
+    "hash": "29e88c18b78862e5362e3944d90cc744"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\pdf-merge-split\\App.jsx": {
+    "mtime": 1778330691.1014748,
+    "hash": "dcc2d94295b873aa2660c7aa588e0226"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\pdf-to-jpg\\App.jsx": {
+    "mtime": 1778330728.2511046,
+    "hash": "05182c68758953abc780b9bd143b0154"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\src\\tools\\pdf-to-word\\App.jsx": {
+    "mtime": 1778330752.3624265,
+    "hash": "d4090dce3ad1a28af4f42fcf3036b91f"
+  },
+  "D:\\development\\Razex-TOOLS\\AGENTS.md": {
+    "mtime": 1778261682.507456,
+    "hash": "2ed67c68f28bc1ef95ac24167431d7e8"
+  },
+  "D:\\development\\Razex-TOOLS\\README.md": {
+    "mtime": 1778261682.507456,
+    "hash": "8d9e894f84ace9eb0d5d5ec7eeedd66f"
+  },
+  "D:\\development\\Razex-TOOLS\\README2.md": {
+    "mtime": 1778261682.5158575,
+    "hash": "d5b5c91c4274f48b7bea75ca8de6e5de"
+  },
+  "D:\\development\\Razex-TOOLS\\requirements.txt": {
+    "mtime": 1778326959.7875907,
+    "hash": "58ba26de4db84a0d40015e4b8409a17a"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\Index.html": {
+    "mtime": 1778261682.5169857,
+    "hash": "483085a5ddf5a2f562f9be3d0c49d0b2"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\README.md": {
+    "mtime": 1778261682.5169857,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\backend\\requirements.txt": {
+    "mtime": 1778261682.5169857,
+    "hash": "3b98f10341213258c25fe591724c3f74"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\index.html": {
+    "mtime": 1778261682.5259712,
+    "hash": "b730510905d3aecd3d3618cbbc40f530"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\README.md": {
+    "mtime": 1778261682.5239434,
+    "hash": "abfa161e3e5434e3e85394bf03d387a4"
+  },
+  "D:\\development\\Razex-TOOLS\\graphify\\README.md": {
+    "mtime": 1778261682.6486156,
+    "hash": "49d205fabc906834a486f6393b5cc7eb"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\frontend\\index.html": {
+    "mtime": 1778261682.6515865,
+    "hash": "22d8aefb37dd14f6231bb6d10be87ac8"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\frontend\\index.html": {
+    "mtime": 1778261682.6597679,
+    "hash": "8788855dfae98ff1966bc370d721b806"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\index.html": {
+    "mtime": 1778261682.6773715,
+    "hash": "4e08841a7a6610ac8fd5b6510e2a69c7"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\README.md": {
+    "mtime": 1778261682.676159,
+    "hash": "abfa161e3e5434e3e85394bf03d387a4"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\frontend\\index.html": {
+    "mtime": 1778261682.690173,
+    "hash": "3a88c1d3b8ef4e57e163349f2b7f73dc"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\frontend\\index.html": {
+    "mtime": 1778261682.7012856,
+    "hash": "8e5c077bf4f94776ab66dd5e57ebf505"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\frontend\\index.html": {
+    "mtime": 1778261682.710795,
+    "hash": "a01bcc41d0ca29abdaaddd1523e2e29b"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\DEPLOYMENT.md": {
+    "mtime": 1778330871.5041804,
+    "hash": "8f10de221d3bcb61a12870c28119c851"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\index.html": {
+    "mtime": 1778261682.7261972,
+    "hash": "5e94f07d3f8b05cef50d1c95380fb9d2"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.531445,
+    "hash": "7e840862161341271697daa99a40d76b"
+  },
+  "D:\\development\\Razex-TOOLS\\background-remover\\frontend\\public\\icons.svg": {
+    "mtime": 1778261682.532714,
+    "hash": "21c7473c592c67dc87223d49892c8f0a"
+  },
+  "D:\\development\\Razex-TOOLS\\image-converter\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.655543,
+    "hash": "e46ee293c951161d7f2ee8ea9253cfea"
+  },
+  "D:\\development\\Razex-TOOLS\\jpg-to-pdf\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.6681488,
+    "hash": "097d5bd08a6094067026a3116639fc7a"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.678882,
+    "hash": "7e840862161341271697daa99a40d76b"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\public\\icons.svg": {
+    "mtime": 1778261682.678882,
+    "hash": "21c7473c592c67dc87223d49892c8f0a"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\src\\assets\\hero.png": {
+    "mtime": 1778261682.684552,
+    "hash": "aead493361b27e7510691c5d7072dfc1"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\src\\assets\\react.svg": {
+    "mtime": 1778261682.684552,
+    "hash": "f0402b67b6ce880f65666bb49e841696"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-compressor\\frontend\\src\\assets\\vite.svg": {
+    "mtime": 1778261682.684552,
+    "hash": "6d5180a782d64c8cf51ba01c2a2184d8"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-merge-split\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.6920242,
+    "hash": "19086649a137e32f91c99d2c8c205892"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-jpg\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.7043257,
+    "hash": "f0f6bc563ae7010c09cd9599ebe10628"
+  },
+  "D:\\development\\Razex-TOOLS\\pdf-to-word\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.7143025,
+    "hash": "a99db56f506f1670e7994bba6c67d731"
+  },
+  "D:\\development\\Razex-TOOLS\\razex-suite\\frontend\\public\\favicon.svg": {
+    "mtime": 1778261682.7261972,
+    "hash": "8afc05aeb328f0f8a04cd576e053d80b"
+  }
+}

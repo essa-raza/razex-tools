@@ -1,0 +1,9 @@
+node_modules/
+dist/
+vendor/
+.venv/
+.git/
+.idea/
+graphify-out/
+__pycache__/
+*.generated.py

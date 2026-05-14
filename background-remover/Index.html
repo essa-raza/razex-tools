@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Razex Background Remover</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        input {
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .container {
+            position: relative;
+            width: 400px;
+            margin: auto;
+        }
+
+        .container img {
+            width: 100%;
+            display: block;
+        }
+
+        .after {
+            position: absolute;
+            top: 0;
+            left: 0;
+            overflow: hidden;
+            width: 50%;
+        }
+
+        .slider {
+            width: 400px;
+            margin-top: 20px;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Razex Background Remover</h1>
+
+<input type="file" id="fileInput" />
+
+<br>
+<button onclick="upload()">Remove Background</button>
+
+<div class="container hidden" id="previewBox">
+    <img id="before">
+    <div class="after" id="afterBox">
+        <img id="after">
+    </div>
+</div>
+
+<input type="range" min="0" max="100" value="50" class="slider hidden" id="slider">
+
+<br>
+
+<button id="downloadBtn" class="hidden">Download</button>
+
+<script>
+let file;
+let resultBlob;
+
+const fileInput = document.getElementById("fileInput");
+const beforeImg = document.getElementById("before");
+const afterImg = document.getElementById("after");
+const afterBox = document.getElementById("afterBox");
+const slider = document.getElementById("slider");
+const previewBox = document.getElementById("previewBox");
+const downloadBtn = document.getElementById("downloadBtn");
+
+fileInput.addEventListener("change", function(e) {
+    file = e.target.files[0];
+    beforeImg.src = URL.createObjectURL(file);
+    previewBox.classList.remove("hidden");
+});
+
+slider.addEventListener("input", function() {
+    afterBox.style.width = slider.value + "%";
+});
+
+async function upload() {
+    if (!file) {
+        alert("Select an image first");
+        return;
+    }
+
+    const formData = new FormData();
+    formData.append("file", file);
+
+    const res = await fetch("http://127.0.0.1:5050/remove-bg", {
+        method: "POST",
+        body: formData
+    });
+
+    const blob = await res.blob();
+    resultBlob = blob;
+
+    const url = URL.createObjectURL(blob);
+    afterImg.src = url;
+
+    slider.classList.remove("hidden");
+    downloadBtn.classList.remove("hidden");
+}
+
+downloadBtn.onclick = () => {
+    const url = URL.createObjectURL(resultBlob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "output.png";
+    a.click();
+};
+</script>
+
+</body>
+</html>
